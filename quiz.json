@@ -1,374 +1,386 @@
 [
   {
-    "question": "The Supreme Court of India ruled that hotels must pay separate copyright royalties for music streamed in guest rooms via cable TV, even if the cable operators already hold broadcasting licenses. From a Corporate Strategy and Operations perspective, how will hotel chains most effectively adapt their cost management models to mitigate this operational expense risk?",
+    "question": "Indian issuers set a record in 2026 by raising $28.5 billion via foreign currency bonds, heavily aided by RBI foreign currency swap facilities that mitigated hedging costs for public institutions and banks. From a Risk Management and Corporate Finance standpoint, what primary structural vulnerability arises if Indian institutions rely extensively on short-to-medium-term RBI swap facilities to hedge long-term foreign debt liabilities?",
     "options": [
-      "Absorb the royalty fees centrally and reduce capital expenditures on property renovations.",
-      "Unbundle in-room entertainment services by switching to guest-device casting (e.g., Chromecast/AirPlay) models to bypass central room broadcasting distribution.",
-      "Pass the raw licensing cost directly to cable TV providers by mandating price cuts in their service-level agreements.",
-      "File a petition under SEBI disclosure guidelines claiming material misrepresentation of operating overheads."
-    ],
-    "answerIndex": 1,
-    "explanation": "Hotels face double-dipping royalty costs if they directly provide broadcast channels containing copyrighted music. Unbundling room entertainment by shifting toward user-authenticated casting setups removes the hotel's legal liability as a 'secondary broadcaster,' eliminating repetitive royalty fees per room. Option A damages long-term asset quality without solving the cost inefficiency. Option C is strategically flawed because cable operators cannot legally absorb venue-specific performance rights fees. Option D is irrelevant as SEBI regulates capital market disclosures, not private copyright litigation or hospitality operational contracts. The core concept tested is operational risk mitigation and business model adaptation under changing regulatory/legal costs.\n\nExam Takeaway: Companies adapt to new regulatory royalties by redesigning service architecture rather than merely attempting to pass on legally unshiftable costs.",
-    "type": "news"
-  },
-  {
-    "question": "The United States recently expanded export controls on high-performance AI computing equipment to Southeast Asian countries to prevent technology diversion to restricted markets. From a Supply Chain Risk Management standpoint, what is the immediate strategic implication for global tech hardware distributors operating in Asia?",
-    "options": [
-      "Distributors must shift from third-party logistics to vertical integration of chip fabrication.",
-      "Distributors must implement strict end-user verification and compliance audits, increasing lead times and administrative overhead.",
-      "Distributors will experience immediate asset write-downs on all consumer-grade electronics inventory.",
-      "Distributors can bypass regulations by re-routing hardware through non-signatory multilateral trade blocks."
-    ],
-    "answerIndex": 1,
-    "explanation": "When export restrictions widen geographically to prevent transshipment (secondary diversion), global distributors must institute stringent Know-Your-Customer (KYC) and end-use tracing procedures. This adds compliance costs, extends order lead times, and elevates supply chain friction. Option A is incorrect because logistics providers cannot easily enter capital-intensive semiconductor fabrication. Option C is incorrect as export controls target high-end enterprise AI equipment, not generic consumer electronics. Option D is incorrect because circumventing export controls invites severe secondary sanctions and legal liability. The core concept tested is supply chain compliance and trade-restriction risk.\n\nExam Takeaway: Secondary trade curbs force supply chains to trade operational velocity for rigorous compliance and end-user verification.",
-    "type": "news"
-  },
-  {
-    "question": "Following a major telecommunications infrastructure failure, a US airline ground stop resulted in thousands of flight cancellations, requiring mandatory passenger refunds under regulatory rules. From an Enterprise Risk Management (ERM) perspective, what fundamental vulnerability in operational design does this systemic crisis illustrate?",
-    "options": [
-      "Excessive reliance on high financial leverage causing working capital depletion.",
-      "Single-point-of-failure exposure in third-party critical infrastructure without sufficient real-time redundant failover systems.",
-      "Failure to hedge against jet fuel price volatility through financial derivative instruments.",
-      "Over-diversification of flight itineraries leading to low fleet utilization metrics."
-    ],
-    "answerIndex": 1,
-    "explanation": "A nationwide ground stop caused by a single telecom vendor's failure exposes a structural reliance on a single point of failure without immediate operational redundancy. ERM requires identifying non-financial operational bottlenecks whose breakdown creates severe cascading financial claims (like mandatory regulatory refunds). Option A relates to capital structure, not operational system failures. Option C relates to market risk management (commodities). Option D misinterprets operational efficiency metrics. The core concept tested is Operational Risk Management and Single-Point-of-Failure (SPOF) risks in enterprise architecture.\n\nExam Takeaway: Critical operational dependencies on external infrastructure require real-time system redundancies to prevent business interruption and regulatory liabilities.",
-    "type": "news"
-  },
-  {
-    "question": "State distribution companies (discoms) in India face a aggregate funding gap of \u20b91 lakh crore despite operating efficiency gains bringing them closer to operational break-even. From a Financial Management and Public Finance perspective, what primary structural issue explains this persistent gap?",
-    "options": [
-      "Inability to issue short-term commercial papers due to SEBI restrictions.",
-      "Accumulated historical debt service costs and delayed subsidy disubursements from state governments preventing cash-flow break-even.",
-      "Excessive equity dilution in international public markets.",
-      "Negative gross margins on commercial and industrial power tariffs relative to residential tariffs."
-    ],
-    "answerIndex": 1,
-    "explanation": "Even if operational revenue equals operational expenses (operational break-even), discoms remain burdened by massive carry-over debt obligations (interest expense) and delayed state subsidy receipts. This creates a working capital and cash-flow deficit. Option A is incorrect as commercial paper issuance depends on creditworthiness, not blanket SEBI bans. Option C is incorrect because discoms are state-owned utilities, not heavily equity-diluted globally traded entities. Option D is factually inverse; discoms cross-subsidize residential users by charging higher tariffs to industrial consumers. The core concept tested is Cash-Flow vs. Accounting Operating Profitability.\n\nExam Takeaway: Reaching operational break-even does not solve debt servicing and cash timing gaps caused by structural working capital delays.",
-    "type": "news"
-  },
-  {
-    "question": "Indian equity markets are debating extending trading hours up to 23 hours daily. From a Market Microstructure and Risk Management perspective, what is a key challenge equity brokers and clearings corporations would face under an extended trading regime?",
-    "options": [
-      "Mandatory conversion of all equity trades into physically settled commodity futures.",
-      "Compression of operational risk-mitigation windows, such as end-of-day margin processing and collateral optimization.",
-      "Complete elimination of algorithmic high-frequency trading capabilities.",
-      "Inability of domestic clearinghouses to interface with the Reserve Bank of India's RTGS system."
-    ],
-    "answerIndex": 1,
-    "explanation": "Near-continuous trading drastically reduces the time available for post-trade clearing, risk management calculations, settlement processing, and intraday-to-end-of-day margin calls. This places strain on operational systems and risk management frameworks. Option A is factually wrong; equity markets do not convert into physical commodity delivery. Option C is incorrect as extended hours typically increase reliance on automated high-frequency trading. Option D is incorrect as RTGS can operate 24/7. The core concept tested is Market Microstructure and Operational Risk in Settlement Cycles.\n\nExam Takeaway: Continuous market operations compress post-trade settlement windows, heightening operational and collateral risk management pressures.",
-    "type": "news"
-  },
-  {
-    "question": "Fund managers note that despite rapid advances in AI that threaten traditional IT outsourcing models, employee additions and stable deal pipelines present selective value opportunities in Indian IT services (WITCH) stocks. From a Corporate Valuation perspective, how should an equity analyst evaluate these stocks?",
-    "options": [
-      "Apply a uniform liquidation value model, assuming instant obsolescence of all IT services assets.",
-      "Evaluate margin sustainability and revenue pivot capability toward AI integration rather than relying solely on legacy revenue multiples.",
-      "Value firms strictly based on book value of fixed physical real estate assets.",
-      "Exclude cost of equity calculations, assuming IT firms carry zero operational risk."
-    ],
-    "answerIndex": 1,
-    "explanation": "When technology shifts threaten core revenues, traditional trailing valuation multiples can be misleading. Analysts must project how successfully IT firms re-skill workforce assets and capture higher-value AI enterprise implementation services to maintain margins. Option A is overly pessimistic, ignoring ongoing cash flows. Option C is wrong because IT firms are light on physical property and valued primarily on human capital cash generation. Option D violates basic valuation principles regarding cost of capital. The core concept tested is Strategic Equity Valuation under Technological Disruption.\n\nExam Takeaway: Valuing companies during technological transitions requires assessing their ability to pivot revenue models rather than relying on legacy valuation multiples.",
-    "type": "news"
-  },
-  {
-    "question": "SBI Research projects India's 10-year G-sec yield to fall from ~7.23% to 6.75\u20137.00% by March 2027, even as potential US Fed tightening poses global spillover risks. If a commercial bank's Asset-Liability Committee (ALCO) anticipates this yield curve shift, how should it strategically reposition its treasury portfolio today?",
-    "options": [
-      "Increase Modified Duration of the Held to Maturity (HTM) portfolio to capture immediate MTM gains",
-      "Extend the Modified Duration of Available for Sale (AFS) and Held for Trading (HFT) portfolios to maximize mark-to-market capital gains",
-      "Shorten the duration of the fixed-income portfolio to insulate the bank from falling interest rates",
-      "Shift fixed-rate assets to floating-rate assets to benefit from lower benchmark rates"
-    ],
-    "answerIndex": 1,
-    "explanation": "Bond prices share an inverse relationship with yields. As yields decline, bond prices rise proportionally to their duration. By extending the Modified Duration of bonds in the AFS/HFT portfolios, the bank positions itself to capture substantial mark-to-market (MTM) capital gains as yields drop from 7.23% toward 6.75%. Option A is incorrect because HTM securities are held to maturity and not marked to market on the income statement. Option C reduces duration, which misses out on capital appreciation during a rate-easing cycle. Option D is incorrect because holding fixed-rate assets (not floating) locks in higher yields before rates fall. The concept tested is Fixed Income Asset-Liability Management (ALM) and Duration Risk Management. Exam Takeaway: Increasing portfolio duration before expected yield drops maximizes mark-to-market capital gains on tradeable bonds.",
-    "type": "news"
-  },
-  {
-    "question": "The Food Safety and Standards Authority of India (FSSAI) ordered a recall of India Gate rice and sanctioned legal prosecution against brand owner KRBL, supplier Jayshree, and retailer D'Mart's subsidiary for safety compliance failures. From a Supply Chain Risk and Brand Strategy perspective, what is the most immediate commercial risk faced by KRBL?",
-    "options": [
-      "Immediate insolvency due to mandatory statutory penalties under the FSSA Act",
-      "Channel disintermediation where D'Mart completely stops selling packaged rice",
-      "Brand equity erosion and potential delisting/chargebacks across organized retail trade channels",
-      "Loss of export licenses across all international trade destinations"
-    ],
-    "answerIndex": 2,
-    "explanation": "When regulatory bodies enforce recalls and prosecute supply chain participants (manufacturer, supplier, retailer), modern trade retailers protect their own brand liability by removing products from shelves, imposing return penalties (chargebacks), and demanding compliance audits. This severely harms consumer trust and revenue velocity. Option A is incorrect because product non-compliance leads to fines/litigation, not immediate bankruptcy. Option B is incorrect because retailers sell multiple brands and won't abandon the entire category. Option D is incorrect because domestic recall actions do not automatically trigger universal global export bans without importing nation mandates. The concept tested is Supply Chain Governance and Reputational Risk. Exam Takeaway: Regulatory product recalls trigger systemic channel risk, including retail shelf delisting and severe brand equity destruction.",
-    "type": "news"
-  },
-  {
-    "question": "New Zealand's government issued a emergency advisory urging citizens to keep 3 days of cash, food, and supplies due to escalating cyber threat vectors targeting critical banking and payment infrastructures. From an Operational Resilience perspective, what key structural risk in modern digital banking does this highlight?",
-    "options": [
-      "Credit risk arising from systemic consumer loan default during network downtime",
-      "Single-point-of-failure risk in centralized electronic payment processing and clearing clearing systems",
-      "Capital adequacy risk due to physical cash withdrawals depleting Tier 1 equity",
-      "Foreign exchange volatility risk caused by international cyber disruption"
-    ],
-    "answerIndex": 1,
-    "explanation": "Advising citizens to hold physical cash underscores the vulnerability of modern cashless economies to cyberattacks on digital settlement systems. If payment switches, core banking software, or telecommunications go offline, retail transactions stall instantly, revealing a single point of failure. Option A is incorrect because short-term network outages do not alter borrower solvency or default credit risk. Option C is incorrect because cash withdrawals convert demand deposits into currency in circulation, altering liability composition without wiping out Tier 1 equity. Option D is incorrect because local operational gridlocks do not inherently drive structural FX rate volatility. The concept tested is Operational Risk and Business Continuity Planning in Financial Infrastructure. Exam Takeaway: Digital finance reliance creates systemic operational vulnerability if backbone payment clearing platforms lack offline resilience.",
-    "type": "news"
-  },
-  {
-    "question": "The Reserve Bank of India (RBI) relaxed rules allowing commercial banks to settle Foreign Currency Non-Resident (Bank) [FCNR(B)] deposit claims prematurely without penalty if the primary account holder dies within the mandatory 1-year lock-in period. From an Asset-Liability Management (ALM) perspective, how does this rule affect bank risk models?",
-    "options": [
-      "It exposes banks to unexpected liquidity outflows and premature FX hedging unbalancing during the lock-in window",
-      "It eliminates interest rate risk on foreign currency liabilities completely",
-      "It increases the bank's Tier 1 Capital requirement to cover operational mortality risk",
-      "It forces banks to convert all FCNR(B) deposits into domestic Rupee term deposits immediately"
+      "Basis risk and roll-over risk if the central bank reduces or price-adjusts swap facilities upon maturity",
+      "Immediate foreign exchange loss due to forced conversion of coupon liabilities into local currency",
+      "Inability to count foreign currency debt as part of total debt for leverage compliance",
+      "Automatic reclassification of foreign currency bonds from senior debt to subordinated debt"
     ],
     "answerIndex": 0,
-    "explanation": "FCNR(B) deposits are foreign currency-denominated fixed deposits with minimum lock-ins to provide stable foreign currency liquidity for banks. Allowing premature closure upon death breaks the locked-in maturity assumption in ALM models. The bank faces sudden USD/FCY liquidity outflow and must unwind corresponding derivative hedges or asset deployments early. Option B is incorrect because interest rate risk remains governed by international yield curves. Option C is incorrect because operational capital requirements are based on systemic operational losses, not life-event deposit settlements. Option D is incorrect because the deposit remains in foreign currency until settled. The concept tested is Banking Asset-Liability Management (Liquidity & FX Hedging Risk). Exam Takeaway: Unscheduled liability liquidity events require banks to adjust cash flow mismatch assumptions and dynamic FX hedging strategies.",
+    "explanation": "When corporate issuers rely on central bank currency swap facilities to hedge long-term offshore debt, they face rollover and basis risk if those facilities are temporary or repriced at market rates upon renewal. If central bank support expires or becomes expensive, the unhedged forex exposure spikes. Option B is incorrect as coupon payments occur per terms, not forced conversions. Option C is incorrect as foreign bonds remain debt regardless of swaps. Option D is incorrect because cross-border swap mechanics do not alter bond seniority structures. The core concept tested is Currency Risk & Swap Execution Risk in cross-border debt financing. Exam Takeaway: Short-term hedging facilities applied to long-term offshore liabilities introduce significant rollover and basis risks when central bank support normalizes balance sheet policies.",
     "type": "news"
   },
   {
-    "question": "India has maintained strict exclusion zones for sensitive agricultural and dairy products (such as cereals, meat, and GM foods) in trade negotiations with the United States. From a Macroeconomic and Trade Policy standpoint, what is the primary economic rationale for retaining tariff protection on these domestic sectors?",
+    "question": "Maruti Suzuki has partnered with Bharat Petroleum (BPCL) to utilize the state-run fuel retailer's vast network to expand its vehicle after-sales service footprint across India. From an Operations Strategy perspective, what is the principal strategic advantage of this asset-light service expansion approach over traditional company-owned service stations?",
     "options": [
-      "To prevent foreign exchange reserves from depleting due to high dairy imports",
-      "To protect low-productivity domestic smallholder farmers from price distortion and predatory dumping by heavily subsidized foreign agribusinesses",
-      "To maximize tariff revenue collection for the central government budget",
-      "To artificially boost domestic retail inflation in basic food staples"
+      "It eliminates inventory holding costs for original equipment spare parts across regional hubs",
+      "It reduces capital expenditure and speeds up market penetration by leveraging existing high-traffic physical infrastructure",
+      "It shifts regulatory compliance responsibilities for vehicle safety entirely to the fuel retailer",
+      "It guarantees fixed long-term gross margins on retail fuel distribution for Maruti Suzuki"
     ],
     "answerIndex": 1,
-    "explanation": "Developed nations heavily subsidize their agricultural and farm sectors. Exposing India's highly fragmented, smallholder agriculture sector to duty-free imports would lead to price suppression and market displacement by large foreign agribusinesses, threatening rural livelihoods. Option A is incorrect because agricultural imports alone would not drain overall macro foreign reserves. Option C is incorrect as the primary goal of protective agricultural tariffs is defensive trade policy, not revenue generation. Option D is incorrect because protectionism aims to stabilize domestic producer incomes, not deliberately cause retail inflation. The concept tested is Trade Economics and Strategic Protectionism. Exam Takeaway: Shielding domestic agriculture from free trade deals protects price stability and agrarian employment against heavily subsidized foreign imports.",
+    "explanation": "Partnering with established retail networks like BPCL allows an automaker to scale its operational footprint rapidly with minimal CapEx compared to buying land and building standalone workshops. Option A is incorrect because spare parts still require inventory management across the service network. Option C is wrong because automotive OEM product liability cannot be transferred to a fuel station partner. Option D is incorrect as Maruti does not earn margins on BPCL's fuel distribution business. The core concept tested is Asset-Light Expansion in Operations Strategy. Exam Takeaway: Strategic partnerships utilizing existing third-party retail channels significantly reduce CapEx and time-to-market when building nationwide service networks.",
     "type": "news"
   },
   {
-    "question": "What happens to a company's Cash Flow from Operations (CFO) under the indirect method when Accounts Receivable increases over an accounting period?",
+    "question": "Kwality Wall's India announced the acquisition of a 63.7% controlling stake in Go Zero, a fast-growing zero-sugar ice cream brand, at a valuation of \u20b9600 crore. Strategic M&A theory suggests that acquiring an emerging player in a niche segment primarily serves what purpose for an established market leader?",
     "options": [
-      "It is added to Net Income because sales increased.",
-      "It is deducted from Net Income because cash has not yet been collected.",
-      "It has zero impact on Cash Flow from Operations.",
-      "It is reported under Cash Flow from Financing."
+      "Instant asset asset write-downs to offset corporate tax liabilities across parent operations",
+      "Preempting strategic disruption, capturing high-growth premium market segments, and expanding product portfolio capability",
+      "Reducing overall working capital requirement across primary dairy supply chains",
+      "Circumventing anti-monopoly regulations set by the Competition Commission of India"
     ],
     "answerIndex": 1,
-    "explanation": "Under the indirect method, an increase in Accounts Receivable represents revenue recognized on the Income Statement for which cash has not yet been received. Therefore, to adjust Net Income down to actual cash generated, this increase must be subtracted from Net Income. Exam Takeaway: Increases in operating assets use cash and must be deducted from Net Income in the operational cash flow section.",
+    "explanation": "Acquiring a fast-growing niche player like Go Zero allows Kwality Wall's to capture market share in the rapidly expanding health-conscious/zero-sugar segment, protecting its core business from disruption while leveraging scale. Option A is incorrect because M&A deals are structured for synergy and growth, not deliberate tax write-downs. Option C is incorrect as adding product lines typically increases product complexity and inventory management. Option D is wrong because acquiring market share increases regulatory scrutiny rather than avoiding it. The core concept tested is Inorganic Growth & Strategic Acquisition in Corporate Strategy. Exam Takeaway: Market leaders acquire fast-growing specialty competitors to capture emerging premium demand and hedge against product portfolio obsolescence.",
+    "type": "news"
+  },
+  {
+    "question": "The United States Senate passed a bill imposing a 15-year ban on Chinese cars over national security concerns. From an International Business Strategy perspective, what is the most likely structural supply chain recalibration for Chinese original equipment manufacturers (OEMs) seeking global market access?",
+    "options": [
+      "Immediate retreat into purely domestic production with total cessation of global expansion",
+      "Nearshoring and setting up manufacturing hubs in third-party countries with favorable trade agreements to re-export products",
+      "Exclusive reliance on digital direct-to-consumer software sales without physical vehicles",
+      "Complete transition from electric vehicle manufacturing to traditional internal combustion engines"
+    ],
+    "answerIndex": 1,
+    "explanation": "Faced with direct bans or high tariffs in major markets like the US, manufacturers often pivot to nearshoring or foreign direct investment in third-party nations (such as Mexico, Vietnam, or Eastern Europe) to bypass direct country-of-origin trade restrictions. Option A is incorrect because major OEMs seek geographic diversification for growth. Option C is invalid as automotive sales require physical delivery. Option D is incorrect as EV technology remains the core competitive advantage for modern automotive entrants. The core concept tested is Trade Policy Risk & Supply Chain Nearshoring in Global Strategy. Exam Takeaway: Severe trade barriers in key export markets force multinational manufacturers to reconfigure global supply chains through intermediary neutral jurisdictions.",
+    "type": "news"
+  },
+  {
+    "question": "Former L&T Chairman A.M. Naik passed away after a legendary career during which he famously defended the engineering giant against hostile takeover attempts by major corporate conglomerates. In Corporate Governance and Defense Strategies, which structural mechanism was famously utilized by L&T to lock in management independence and thwart hostile takeovers?",
+    "options": [
+      "Selling core profit-generating business units to lower overall enterprise valuation",
+      "Creating an Employees' Stock Ownership Trust (ESOT) to aggregate equity ownership in friendly employee hands",
+      "Issuing high-yield junk bonds to increase leverage ratios beyond acceptable market levels",
+      "Converting all existing equity into non-voting preference shares"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under A.M. Naik, L&T created an Employee Stock Ownership Trust (ESOT) that consolidated equity stakes for employees, acting as a structural 'white squire' defense to maintain management control and protect against hostile bids. Option A (scorched earth strategy) strips value and damages long-term enterprise health. Option C (poison put/debt burden) impairs financial solvency unnecessarily. Option D is incorrect because equity shares were not converted to non-voting preference shares. The core concept tested is Anti-Takeover Defense Mechanisms in Corporate Governance. Exam Takeaway: Employee Stock Ownership Trusts can act as effective defensive ownership structures against hostile corporate takeovers while aligning employee incentives.",
+    "type": "news"
+  },
+  {
+    "question": "High-net-worth digital asset portfolios linked to high-profile political families saw paper values erode by nearly 88% in 2026, falling from $4.5 billion to $540 million across decentralized finance assets. From a Valuation and Financial Risk Management perspective, what key risk factor accounts for such extreme drawdowns in speculative digital token holdings?",
+    "options": [
+      "Systemic interest rate caps imposed by international multilateral organizations like the IMF",
+      "High illiquidity, severe concentration risk, and sharp declines in speculative sentiment without underlying cash flows",
+      "Mandatory dividend distribution requirements enforced by decentralized autonomous organizations (DAOs)",
+      "Severe foreign exchange capital controls across all developed equity exchanges"
+    ],
+    "answerIndex": 1,
+    "explanation": "Speculative crypto assets lack intrinsic baseline cash flows (like coupons or profits), making their valuation highly volatile and dependent on speculative sentiment. High asset concentration in low-liquidity tokens amplifies downward price pressure when market sentiment turns negative. Option A is incorrect as central banks do not set crypto interest caps. Option C is wrong because tokens do not carry mandatory dividend payouts. Option D is incorrect as crypto markets trade outside equity foreign exchange controls. The core concept tested is Asset Concentration & Liquidity Risk in Portfolio Management. Exam Takeaway: Non-cash-flow-generating speculative assets with high concentration suffer catastrophic drawdowns when market sentiment shifts and liquidity contracts.",
+    "type": "news"
+  },
+  {
+    "question": "The Reserve Bank of India (RBI) has launched special foreign exchange inflow mechanisms to mobilize substantial foreign currency and bolster foreign exchange reserves. From an Asset-Liability Management (ALM) and Macroeconomic perspective, what primary financial risk must the RBI actively manage when conducting these large-scale foreign currency interventions?",
+    "options": [
+      "Immediate expansion of the fiscal deficit due to direct sovereign bond issuance",
+      "Domestic liquidity distortions and sterilization costs associated with offsetting local currency expansion",
+      "Elimination of counterparty credit risk for domestic commercial banks engaged in trade finance",
+      "Structural decline in domestic money supply leading to immediate deflation"
+    ],
+    "answerIndex": 1,
+    "explanation": "When a central bank absorbs large volumes of foreign currency, it injects an equivalent amount of domestic currency into the banking system. To prevent this excess liquidity from fueling domestic inflation or distorting interest rates, the central bank must engage in 'sterilization' (e.g., selling government bonds or using liquidity absorption facilities). Sterilization incurs interest expenses for the central bank and alters systemic liquidity. Option A is incorrect because monetary interventions affect central bank operations rather than the direct sovereign fiscal deficit. Option C is incorrect as foreign exchange intervention does not eliminate credit risk. Option D is incorrect because foreign currency absorption expands, rather than contracts, domestic liquidity. The core concept tested is Monetary Policy Transmission and Central Bank Liquidity Management (Macroeconomics/Risk Management). Exam Takeaway: Large foreign reserve accumulation requires active sterilization to manage systemic liquidity and inflation risks effectively.",
+    "type": "news"
+  },
+  {
+    "question": "VIP Industries is launching a new brand, Savoy Paris, to capture growth in the premium luggage segment while pursuing margin expansion. From a Strategic Management and Portfolio Perspective, what is the core strategic risk associated with introducing a premium sub-brand into a portfolio historically known for mid-market product offerings?",
+    "options": [
+      "Immediate loss of distribution channels due to mandatory regulatory price ceilings",
+      "Brand dilution and customer skepticism if the market perceives insufficient value differentiation from the core brand",
+      "Automated expansion of gross margins without requiring additional investment in marketing or R&D",
+      "Inability to utilize existing supply chain infrastructure to manufacture premium products"
+    ],
+    "answerIndex": 1,
+    "explanation": "Moving upmarket via line extension or new brand introduction (Savoy Paris) carries brand equity risks. Consumers may doubt the premium positioning if the flagship brand is associated with budget or mid-market segments, leading to brand confusion or failure to justify higher price points. Option A is incorrect as consumer luggage is not subject to regulatory price ceilings. Option C is incorrect because premiumization requires significant initial brand-building and product differentiation outlays. Option D is incorrect because supply chains can often be adapted, making it an operational challenge rather than the primary strategic positioning risk. The core concept tested is Premiumization Strategy and Brand Equity (Marketing/Strategy). Exam Takeaway: Upmarket brand extensions must establish clear value differentiation to prevent brand dilution and customer resistance.",
+    "type": "news"
+  },
+  {
+    "question": "SEBI has relaxed salary disclosure requirements for key managerial personnel at Mutual Fund Asset Management Companies (AMCs). From a Corporate Governance and Capital Markets perspective, how does this regulatory change balance investor protection with executive talent management?",
+    "options": [
+      "It completely eliminates all mandatory disclosures required under public fund accounting rules",
+      "It reduces competitive poaching and operational privacy friction while maintaining essential regulatory oversight via direct compliance filings",
+      "It forces mutual funds to convert top management compensation into fixed, non-performance-linked instruments",
+      "It shifts the burden of fund valuation auditing directly to retail unitholders"
+    ],
+    "answerIndex": 1,
+    "explanation": "Extensive public individual salary disclosures in mutual fund AMCs can create talent poaching issues and privacy concerns without necessarily enhancing investment performance for unitholders. Easing granular public disclosures while retaining aggregate or regulatory reporting reduces talent attrition risks while maintaining governance standards. Option A is incorrect because SEBI has relaxed specific disclosure granularity, not abolished reporting entirely. Option C is incorrect as compensation structures remain dynamic and market-driven. Option D is incorrect because valuation auditing is conducted by registered auditors, not unitholders. The core concept tested is Capital Market Regulation and Corporate Governance (Risk Management/Strategy). Exam Takeaway: Regulators balance transparency with operational costs to prevent talent distortion while preserving market integrity.",
+    "type": "news"
+  },
+  {
+    "question": "The implementation of zero-duty trade under the India-UK Comprehensive Economic and Trade Agreement (CETA) allows Indian jewelers and coffee exporters tariff-free access to the UK market. From an International Business and Trade Theory perspective, what is the most direct economic impact on export-oriented Indian firms?",
+    "options": [
+      "Elimination of foreign exchange volatility across all UK export contracts",
+      "Immediate margin expansion or price competitiveness enhancement relative to exporters from non-agreement countries",
+      "Mandatory redenomination of all domestic trade settlements into British Pounds (GBP)",
+      "Automatic reduction of domestic input production costs in India"
+    ],
+    "answerIndex": 1,
+    "explanation": "Eliminating import tariffs allows Indian exporters to lower the price of their goods in destination markets (boosting sales volume) or retain higher realization margins. This creates a competitive advantage over non-signatory nations facing standard tariffs. Option A is incorrect because bilateral trade agreements do not eliminate foreign exchange rate risks. Option C is incorrect because trade invoicing currency choices remain commercial decisions. Option D is incorrect as tariffs are destination-market charges, not domestic production costs. The core concept tested is Tariff Economics and International Trade Strategy (Economics/Strategy). Exam Takeaway: Free trade agreements lower market entry barriers, enhancing product price competitiveness in target destinations.",
+    "type": "news"
+  },
+  {
+    "question": "Crisil projects that Non-Banking Financial Company (NBFC) vehicle loan Assets Under Management (AUM) will compound at 13% annually to reach \u20b912 trillion by FY28. If an NBFC funds these long-term vehicle loans using short-term Commercial Papers (CPs), what primary Asset-Liability Management (ALM) vulnerability does it create?",
+    "options": [
+      "Positive Duration Gap leading to low interest rate sensitivity",
+      "Maturity Mismatch resulting in acute refinancing and liquidity risk",
+      "Over-collateralization leading to capital inadequacy ratios",
+      "Inability to generate interest income due to fixed-rate loan assets"
+    ],
+    "answerIndex": 1,
+    "explanation": "Funding multi-year auto loans (long-term assets) with short-term commercial papers (short-term liabilities) creates a classic maturity mismatch. The NBFC must constantly roll over its short-term debt. If money market liquidity tightens or interest rates spike, the firm faces severe rollover and refinancing risks. Option A is incorrect because funding long-term assets with short-term debt creates high duration mismatch and rate sensitivity. Option C is incorrect as over-collateralization improves credit security, not capital deficiency. Option D is incorrect because asset yield generation is independent of debt instrument tenure. The core concept tested is Asset-Liability Mismatch and Liquidity Risk (Corporate Finance/Risk Management). Exam Takeaway: Mismatched asset-liability maturities expose financial intermediaries to severe liquidity and refinancing shocks.",
+    "type": "news"
+  },
+  {
+    "question": "Infosys has increased minimum daily required office hours to 6 hours as part of its return-to-office (RTO) compliance policy. From an Organizational Behaviour and Human Resource Operations standpoint, what potential operational risk must leadership manage during this transition?",
+    "options": [
+      "Immediate increase in corporate tax rates on offshore IT revenues",
+      "Voluntary employee turnover and talent attrition, particularly among senior and specialized talent",
+      "Inability to account for capital expenditures on real estate assets",
+      "Direct violation of international software licensing standard frameworks"
+    ],
+    "answerIndex": 1,
+    "explanation": "Strict return-to-office mandates often trigger pushback from employees who value flexibility, potentially leading to increased attrition among high-performing workers who have alternative remote or hybrid options. Option A is incorrect because RTO policies have no impact on corporate tax rates. Option C is incorrect because physical facilities are already accounted for on the balance sheet as PP&E. Option D is incorrect as HR workplace mandates do not breach software licensing agreements. The core concept tested is Workplace Governance and Human Resource Risk Management (Organizational Behaviour). Exam Takeaway: Rigid return-to-work enforcement can trigger key talent loss if not aligned with competitive market flexibility.",
+    "type": "news"
+  },
+  {
+    "question": "If a manufacturing company buys a piece of machinery for $50,000 using cash, how does this transaction immediately affect its Financial Statements?",
+    "options": [
+      "Operating Cash Flow decreases by $50,000, and Net Income decreases by $50,000.",
+      "Investing Cash Flow decreases by $50,000, while total balance sheet assets remain unchanged.",
+      "Financing Cash Flow decreases by $50,000, and Net Income decreases by $50,000.",
+      "Investing Cash Flow decreases by $50,000, and total balance sheet assets drop by $50,000."
+    ],
+    "answerIndex": 1,
+    "explanation": "Purchasing machinery is a capital expenditure, which is categorized under Cash Flow from Investing (CFI). Cash (an asset) decreases by $50,000, while Property, Plant, & Equipment (an asset) increases by $50,000. Therefore, total assets on the Balance Sheet remain the same immediately following the purchase, and Net Income is only impacted later as depreciation expense is recognized over time.\n\nExam Takeaway: Capital expenditures directly impact Investing Cash Flow and swap one balance sheet asset for another without immediately reducing Net Income.",
     "type": "apti"
   },
   {
-    "question": "In a Discounted Cash Flow (DCF) model, which cost of capital is used to discount Unlevered Free Cash Flows (FCFF) to calculate Enterprise Value?",
+    "question": "Which of the following describes the correct relationship between Enterprise Value (EV) and Equity Value?",
     "options": [
-      "Cost of Equity (Ke)",
-      "Cost of Debt (Kd)",
-      "Weighted Average Cost of Capital (WACC)",
-      "Risk-Free Rate (Rf)"
+      "Enterprise Value = Equity Value + Total Debt - Cash & Cash Equivalents",
+      "Enterprise Value = Equity Value - Total Debt + Cash & Cash Equivalents",
+      "Enterprise Value = Equity Value + Net Working Capital - Preferred Stock",
+      "Enterprise Value = Equity Value - Market Capitalization + Total Liabilities"
+    ],
+    "answerIndex": 0,
+    "explanation": "Enterprise Value represents the total value of a core operating business attributable to all providers of capital. To go from Equity Value (market cap) to Enterprise Value, you add debt and subtract excess cash because an acquirer would assume the target's net debt while absorbing its cash.\n\nExam Takeaway: Enterprise Value reflects total operating asset value by adding net debt (Total Debt minus Cash) to Equity Value.",
+    "type": "apti"
+  },
+  {
+    "question": "In Microsoft Excel, which function allows a user to sum values in a range based on multiple operational criteria across different columns?",
+    "options": [
+      "SUMIF",
+      "COUNTIFS",
+      "SUMIFS",
+      "SUMPRODUCT_MULTI"
     ],
     "answerIndex": 2,
-    "explanation": "Unlevered Free Cash Flow (FCFF) belongs to both debt and equity holders. Therefore, it must be discounted using the overall cost of capital representing all capital providers, which is the Weighted Average Cost of Capital (WACC). Discounting Levered FCF uses the Cost of Equity. Exam Takeaway: Match unlevered cash flows with WACC to derive Enterprise Value, and levered cash flows with Cost of Equity to derive Equity Value.",
+    "explanation": "The SUMIFS function adds cells in a target range that meet multiple specified conditions. SUMIF only supports a single criterion, while COUNTIFS counts occurrences rather than summing financial values.\n\nExam Takeaway: Use SUMIFS when summing numerical values subject to two or more logical conditions in Excel models.",
     "type": "apti"
   },
   {
-    "question": "Under SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, what mandatory trigger forces an acquirer to make an Open Offer to public shareholders upon crossing a specific shareholding threshold in a listed Indian company?",
+    "question": "To prevent sudden domestic currency depreciation caused by external economic shocks, how can a central bank intervene directly in the foreign exchange market?",
     "options": [
-      "Crossing 10% voting rights",
-      "Crossing 25% voting rights",
-      "Crossing 51% voting rights",
-      "Crossing 75% voting rights"
+      "Sell foreign currency reserves and buy domestic currency in the spot market.",
+      "Buy foreign currency reserves using domestic currency in the spot market.",
+      "Lower the foreign reserve requirement ratio for domestic commercial banks.",
+      "Issue zero-coupon bonds to domestic foreign exchange dealers."
     ],
-    "answerIndex": 1,
-    "explanation": "Under SEBI Takeover Regulations, acquiring 25% or more of voting rights in a listed target company triggers a mandatory public open offer to acquire at least an additional 26% from public shareholders. This gives minority shareholders an exit option during change-of-control events. Exam Takeaway: The fundamental trigger threshold for a mandatory SEBI open offer in India is 25% voting rights.",
+    "answerIndex": 0,
+    "explanation": "When a domestic currency depreciates rapidly, central banks support its value by selling foreign currency reserves (e.g., US Dollars) and buying back the domestic currency. This supply-side intervention increases market demand for the local currency.\n\nExam Takeaway: Selling foreign reserves absorbs excess local currency and helps stabilize or strengthen currency valuations during volatility.",
     "type": "apti"
   },
   {
-    "question": "Which dynamic lookup function in modern Microsoft Excel eliminates the left-to-right lookup restriction inherent to VLOOKUP without requiring INDEX/MATCH combinations?",
+    "question": "If a corporate financial analyst wants to measure a firm's operational profitability independent of capital structure and tax jurisdictions, which metric should be evaluated?",
     "options": [
-      "HLOOKUP",
-      "XLOOKUP",
-      "LOOKUP",
-      "OFFSET"
-    ],
-    "answerIndex": 1,
-    "explanation": "XLOOKUP allows financial analysts to search in any direction (left, right, up, down) and defaults to an exact match, replacing older functions like VLOOKUP and simplifying complex INDEX/MATCH formulas. Exam Takeaway: XLOOKUP is the modern standard in financial modeling for bi-directional and exact-match lookups.",
-    "type": "apti"
-  },
-  {
-    "question": "If a company has a Price-to-Earnings (P/E) ratio of 25x and earnings per share (EPS) of $4.00, what is its current stock price?",
-    "options": [
-      "$6.25",
-      "$21.00",
-      "$100.00",
-      "$125.00"
+      "Net Profit Margin",
+      "Return on Equity (ROE)",
+      "EBITDA Margin",
+      "Earnings Per Share (EPS)"
     ],
     "answerIndex": 2,
-    "explanation": "P/E ratio is calculated as Stock Price divided by Earnings Per Share (EPS). Rearranging the formula: Stock Price = P/E Ratio \u00d7 EPS = 25 \u00d7 $4.00 = $100.00. Exam Takeaway: Equity valuation metrics like P/E directly link share price to net income metrics.",
+    "explanation": "EBITDA strips out interest (capital structure), taxes (jurisdictional rates), and non-cash items like depreciation and amortization. Metrics like Net Profit Margin, ROE, and EPS are all directly impacted by leverage and corporate tax obligations.\n\nExam Takeaway: EBITDA Margin evaluates pure operational efficiency before debt structure, non-cash charges, and tax policies take effect.",
     "type": "apti"
   },
   {
-    "question": "What economic term describes a market scenario characterized by stagnant economic growth, high unemployment, and high inflation occurring simultaneously?",
+    "question": "When building a Discounted Cash Flow (DCF) model, which components are added back to Operating Income (EBIT) to arrive at Unlevered Free Cash Flow (FCFF)?",
     "options": [
-      "Deflation",
-      "Hyperinflation",
-      "Stagflation",
-      "Recessionary Gap"
+      "Taxes, minus Interest Expense, plus Capital Expenditures",
+      "Non-cash expenses (like D&A), minus Capital Expenditures, minus Change in Net Working Capital",
+      "Dividends Paid, plus Debt Repayments, minus Depreciation",
+      "Capital Expenditures, plus Change in Net Working Capital, minus Interest Income"
+    ],
+    "answerIndex": 1,
+    "explanation": "Starting from EBIT after adjusted taxes (NOPAT), non-cash charges like Depreciation & Amortization are added back because they involve no actual cash outflow. Capital expenditures (CapEx) and increases in Net Working Capital are subtracted as they represent direct cash outflows required to maintain and grow operations.\n\nExam Takeaway: Unlevered Free Cash Flow equals NOPAT + D&A - CapEx - Change in Net Working Capital.",
+    "type": "apti"
+  },
+  {
+    "question": "Under SEBI guidelines, what mandatory measure must an Indian listed company enforce to maintain regulatory compliance if its public shareholding falls below 25%?",
+    "options": [
+      "Initiate a compulsory delisting process within 30 days.",
+      "Increase public shareholding to at least 25% within a stipulated compliance period.",
+      "Merge immediately with an existing publicly listed holding entity.",
+      "Convert all promoter equity shares into non-voting preference shares."
+    ],
+    "answerIndex": 1,
+    "explanation": "SEBI's Minimum Public Shareholding (MPS) rules mandate that listed companies in India must maintain at least 25% public float. If promoter actions or corporate restructuring drop public ownership below this floor, the company must bring it back to 25% within a designated timeline (typically one year) using approved methods like Offer for Sale (OFS) or Qualified Institutions Placement (QIP).\n\nExam Takeaway: SEBI mandates a minimum 25% public shareholding for listed Indian companies to ensure liquidity and protect minority shareholder interest.",
+    "type": "apti"
+  },
+  {
+    "question": "A retail company shows a Current Ratio of 2.5x but a Quick Ratio (Acid-Test) of 0.7x. What does this significant divergence reveal about the firm's short-term liquidity?",
+    "options": [
+      "The firm holds excessive short-term marketable securities.",
+      "The firm relies heavily on illiquid inventory to satisfy short-term obligations.",
+      "The firm's trade payables are due immediately.",
+      "The firm has an abnormally high cash conversion velocity."
+    ],
+    "answerIndex": 1,
+    "explanation": "The Current Ratio includes inventory (Current Assets / Current Liabilities), whereas the Quick Ratio excludes inventory ((Current Assets - Inventory) / Current Liabilities). A wide gap indicates that the majority of current assets are tied up in inventory, which may not be converted to cash quickly enough to pay off immediate liabilities.\n\nExam Takeaway: A high Current Ratio combined with a low Quick Ratio points to heavy reliance on inventory for liquidity.",
+    "type": "apti"
+  },
+  {
+    "question": "What is the primary function of the Alt + = shortcut key in Microsoft Excel during financial modeling?",
+    "options": [
+      "It automatically inserts a dynamic XLOOKUP formula.",
+      "It creates an absolute cell reference for the selected cell.",
+      "It automatically generates an AutoSum formula for adjacent numerical ranges.",
+      "It converts text-formatted numbers into financial currency format."
     ],
     "answerIndex": 2,
-    "explanation": "Stagflation occurs when low economic growth (stagnation) combines with elevated inflation. This creates a dilemma for central banks because raising interest rates to curb inflation further depresses economic growth. Exam Takeaway: Stagflation represents the challenging coexistence of high inflation and economic stagnation.",
+    "explanation": "Pressing Alt + = in Excel executes the AutoSum feature, automatically detecting adjacent continuous rows or columns of numbers and inserting the SUM function.\n\nExam Takeaway: Alt + = is the core speed shortcut for quickly summing rows and columns in financial models.",
     "type": "apti"
   },
   {
-    "question": "Under the Net Working Capital (NWC) formula, how is standard NWC calculated on a company's balance sheet?",
+    "question": "In macroeconomic analysis, what policy action would a central bank like the RBI take under an 'Accommodative' monetary policy stance?",
     "options": [
-      "Total Assets minus Total Liabilities",
-      "Current Assets minus Current Liabilities",
-      "Cash plus Inventory minus Debt",
-      "Long-term Assets minus Long-term Liabilities"
+      "Increase key policy rates to curb economic growth.",
+      "Reduce policy rates or keep liquidity abundant to stimulate economic activity.",
+      "Sell government securities aggressively via open market operations.",
+      "Increase the Cash Reserve Ratio (CRR) to restrict commercial credit creation."
     ],
     "answerIndex": 1,
-    "explanation": "Net Working Capital measures short-term liquidity and operational efficiency, calculated as Current Assets minus Current Liabilities. Positive NWC indicates a firm can cover its short-term obligations easily. Exam Takeaway: Working capital tracks operational short-term liquidity via Current Assets minus Current Liabilities.",
+    "explanation": "An accommodative monetary policy stance signifies that the central bank is prepared to cut interest rates or keep them low to inject liquidity into the banking system, encouraging corporate borrowing and economic expansion.\n\nExam Takeaway: Accommodative policy aims to spur economic growth through lower policy rates and increased market liquidity.",
     "type": "apti"
   },
   {
-    "question": "Which accounting statement provides a snapshot of a company's financial position at a single specific point in time rather than over a period of time?",
+    "question": "In corporate valuation, how is the Gordon Growth Model used to estimate the Terminal Value of a firm at the end of an explicit forecast period?",
     "options": [
-      "Income Statement",
-      "Statement of Cash Flows",
-      "Balance Sheet",
-      "Statement of Shareholders' Equity"
+      "Terminal Value = Terminal Year Free Cash Flow \u00d7 Cost of Capital",
+      "Terminal Value = Terminal Year Free Cash Flow / (Cost of Capital + Perpetual Growth Rate)",
+      "Terminal Value = Final Year Free Cash Flow \u00d7 (1 + g) / (Cost of Capital - Perpetual Growth Rate)",
+      "Terminal Value = Enterprise Value / EBITDA Multiple"
     ],
     "answerIndex": 2,
-    "explanation": "The Balance Sheet is a point-in-time snapshot of assets, liabilities, and equity on a specific date (e.g., March 31). The Income Statement and Cash Flow Statement report performance measured over a time interval. Exam Takeaway: The Balance Sheet is a static snapshot, whereas income and cash flow statements measure performance over a period.",
+    "explanation": "The Gordon Growth Model calculates Terminal Value by taking the normalized cash flow of the final forecast period, growing it by a sustainable perpetual growth rate (g), and dividing the result by the discount rate (WACC or Cost of Capital) minus g.\n\nExam Takeaway: Terminal Value in DCF modeling accounts for all cash flows beyond the explicit forecast period assuming perpetual growth.",
     "type": "apti"
   },
   {
-    "question": "In corporate finance, what type of financial instrument is a convertible bond?",
+    "question": "If a commercial bank's non-performing assets (NPAs) increase significantly, how does this directly impact the bank's Income Statement?",
     "options": [
-      "Pure equity security with guaranteed dividends",
-      "Hybrid debt security that can be converted into equity shares",
-      "Derivative contract traded exclusively on commodities exchanges",
-      "Short-term treasury paper issued by central banks"
+      "It increases interest income due to penal interest charges.",
+      "It increases provisioning expenses, which reduces net profit.",
+      "It directly decreases non-interest operating overheads.",
+      "It leads to an immediate non-cash gain in shareholder equity reserves."
     ],
     "answerIndex": 1,
-    "explanation": "Convertible bonds are debt securities that offer fixed interest payments but allow the holder to convert the bond into a specified number of common equity shares at predetermined times and rates. Exam Takeaway: Convertibles are hybrid instruments providing downside protection via fixed income and upside exposure via equity conversion.",
+    "explanation": "When loans become non-performing, regulatory rules require banks to set aside capital against potential credit losses. These 'provisions' are charged as an expense on the Income Statement, reducing net earnings.\n\nExam Takeaway: Higher bad loans require higher provisions for credit losses, directly lowering a bank's bottom-line profitability.",
     "type": "apti"
   },
   {
-    "question": "To maintain price stability and absorb surplus banking system liquidity, which framework allows the Reserve Bank of India (RBI) to absorb liquidity from banks without offering government securities as collateral?",
+    "question": "In financial analysis, what does a coverage ratio such as Interest Coverage Ratio measure?",
     "options": [
-      "Marginal Standing Facility (MSF)",
-      "Standing Deposit Facility (SDF)",
-      "Repo Rate Facility",
-      "Cash Reserve Ratio (CRR)"
+      "The ratio of corporate equity relative to long-term liabilities.",
+      "A company's ability to pay interest expenses on outstanding debt from operating earnings.",
+      "The percentage of revenue covered by fixed capital assets.",
+      "The total amount of insurance coverage maintained against operational risk."
     ],
     "answerIndex": 1,
-    "explanation": "Introduced in 2022, the Standing Deposit Facility (SDF) allows the RBI to absorb overnight excess liquidity from commercial banks without transferring government collateral, simplifying liquidity management. MSF and Repo involve collateral transactions. Exam Takeaway: SDF is RBI's uncollateralized liquidity absorption tool operating at a rate lower than the policy Repo Rate.",
+    "explanation": "The Interest Coverage Ratio (calculated as EBIT divided by Interest Expense) assesses how easily a company can pay the interest due on its outstanding debt out of its earnings before interest and taxes.\n\nExam Takeaway: Higher Interest Coverage Ratios indicate a safer debt profile and lower risk of default on interest obligations.",
     "type": "apti"
   },
   {
-    "question": "What financial metric measures the annual dividend paid by a company relative to its share price, expressed as a percentage?",
+    "question": "If the Reserve Bank of India (RBI) raises the Cash Reserve Ratio (CRR) by 50 basis points, how does this regulatory change affect commercial bank liquidity?",
     "options": [
-      "Dividend Payout Ratio",
-      "Dividend Yield",
-      "Retention Ratio",
-      "Earnings Yield"
+      "Banks must park a higher percentage of deposits with the RBI without interest, reducing lendable funds.",
+      "Banks gain additional liquidity because the RBI pays higher interest on reserves.",
+      "Banks are forced to sell their holdings of foreign currencies to the RBI.",
+      "Banks can clear secondary market bond trades without margin posting."
+    ],
+    "answerIndex": 0,
+    "explanation": "The Cash Reserve Ratio (CRR) mandates the specified minimum percentage of total customer deposits that commercial banks must hold as reserves in cash with the RBI. Raising the CRR locks up more bank capital, directly reducing the funds available for commercial lending.\n\nExam Takeaway: Increasing CRR absorbs money from the banking system, tightening liquidity and credit creation capability.",
+    "type": "apti"
+  },
+  {
+    "question": "In corporate finance, what does a negative Working Capital balance indicate about a business model?",
+    "options": [
+      "The company is facing immediate corporate bankruptcy.",
+      "Current liabilities exceed current assets, which is common in cash-upfront models like retail grocery chains.",
+      "The company has zero cash flow from financing activities.",
+      "The firm's long-term fixed assets are entirely funded by equity."
     ],
     "answerIndex": 1,
-    "explanation": "Dividend Yield equals Annual Dividend per Share divided by Stock Price per Share. In contrast, Dividend Payout Ratio measures dividends paid as a percentage of Net Income. Exam Takeaway: Dividend Yield measures income return relative to stock price, whereas payout ratio measures income distribution relative to earnings.",
+    "explanation": "Negative working capital occurs when Current Liabilities exceed Current Assets. While risky for some firms, efficient business models (like Amazon or McDonald's) intentionally operate with negative working capital because customers pay immediately in cash, while suppliers are paid on extended credit terms.\n\nExam Takeaway: Negative working capital can reflect exceptional supply chain power and rapid cash collection rather than immediate distress.",
     "type": "apti"
   },
   {
-    "question": "In financial modeling, what key shortcut in Microsoft Excel evaluates specific parts of a complex formula inside the formula bar by evaluating highlighted selections?",
+    "question": "Which valuation metric is most appropriate when comparing capital-intensive companies with different capital structures and depreciation policies?",
     "options": [
-      "F2",
-      "F4",
-      "F9",
-      "F11"
+      "Price-to-Earnings (P/E) Ratio",
+      "EV / EBITDA",
+      "Price-to-Book (P/B) Ratio",
+      "Dividend Yield"
+    ],
+    "answerIndex": 1,
+    "explanation": "EV/EBITDA evaluates the entire firm (Enterprise Value) relative to pre-interest, pre-tax, and pre-depreciation earnings. Because it removes non-cash accounting choices (depreciation) and debt capital structures (interest), it allows clean operational comparisons between heavy industrial or telecommunications firms.\n\nExam Takeaway: EV/EBITDA standardizes comparisons across capital-intensive firms by eliminating structural debt and depreciation differences.",
+    "type": "apti"
+  },
+  {
+    "question": "When modeling financial statements in Excel, what error value does the spreadsheet display if a formula attempts to divide a cell value by an empty cell or zero?",
+    "options": [
+      "#VALUE!",
+      "#N/A",
+      "#DIV/0!",
+      "#REF!"
     ],
     "answerIndex": 2,
-    "explanation": "Highlighting a portion of a formula and pressing F9 evaluates that specific selection to its calculated result, aiding in debugging complex financial formulas. Pressing Esc exits without saving the evaluated text. Exam Takeaway: Use F9 in Excel formula editing to evaluate and debug individual calculation steps.",
+    "explanation": "Excel displays the #DIV/0! error when a formula attempts division by zero or by a blank cell, which is treated as zero. Analysts wrap such calculations in IFERROR to maintain clean outputs.\n\nExam Takeaway: #DIV/0! indicates an explicit or implicit division by zero in financial modeling formulas.",
     "type": "apti"
   },
   {
-    "question": "What primary effect does an asset write-down (e.g., a $10 million impairment charge) have on a company's cash flow statement in the period it occurs?",
+    "question": "Under SEBI (Listing Obligations and Disclosure Requirements) regulations, what key corporate governance rule applies to the composition of the Board of Directors for top listed entities?",
     "options": [
-      "It reduces Cash Flow from Financing by $10 million.",
-      "It reduces Cash Flow from Operations by $10 million.",
-      "It has no impact on ending cash because it is added back to Net Income as a non-cash expense.",
-      "It increases Cash Flow from Investing by the tax shield amount only."
-    ],
-    "answerIndex": 2,
-    "explanation": "An impairment write-down is a non-cash charge that reduces Net Income on the Income Statement. On the Cash Flow Statement, it is added back to Net Income under Cash Flow from Operations, resulting in zero net impact on cash (excluding potential tax shield effects). Exam Takeaway: Non-cash impairments lower reported earnings but are added back in CFO, leaving cash balances unchanged.",
-    "type": "apti"
-  },
-  {
-    "question": "Which macro-level metric measures the value of all final goods and services produced within a country's geographic borders over a specific period?",
-    "options": [
-      "Gross National Product (GNP)",
-      "Gross Domestic Product (GDP)",
-      "Net National Product (NNP)",
-      "Gross Value Added (GVA) at factor cost only"
+      "At least 50% of the board must consist of foreign institutional investors.",
+      "The board must have at least one Independent Woman Director.",
+      "All board members must hold executive positions within the corporate structure.",
+      "The Board Chairperson must also serve as the Chief Financial Officer (CFO)."
     ],
     "answerIndex": 1,
-    "explanation": "Gross Domestic Product (GDP) measures total output produced strictly within a country's geographic boundaries. GNP includes net income from abroad earned by residents. Exam Takeaway: GDP focuses on geographic boundaries of production, whereas GNP focuses on ownership and nationality.",
+    "explanation": "SEBI LODR regulations mandate that top listed entities in India must have at least one independent woman director on their Board of Directors to promote diversity and independent oversight in corporate governance.\n\nExam Takeaway: SEBI enforces board independence and diversity standards, including the requirement for at least one Independent Woman Director.",
     "type": "apti"
   },
   {
-    "question": "In investment valuation, how is the Equity Risk Premium (ERP) defined when calculating expected equity returns using the Capital Asset Pricing Model (CAPM)?",
+    "question": "What happens to the price and yield of an existing corporate bond when market interest rates rise?",
     "options": [
-      "The rate of return on 10-year risk-free government bonds.",
-      "The excess return expected from holding the market portfolio over the risk-free rate.",
-      "The firm's total debt cost divided by equity market capitalization.",
-      "The historical dividend yield of broad market indexes."
+      "Bond prices increase, and yields decrease.",
+      "Bond prices decrease, and yields increase.",
+      "Both bond prices and yields increase simultaneously.",
+      "Bond prices remain unchanged while yields drop to zero."
     ],
     "answerIndex": 1,
-    "explanation": "Equity Risk Premium (ERP) is the expected market return minus the risk-free rate (Rm - Rf). It represents the extra yield investors demand for choosing risky stocks over risk-free assets. Exam Takeaway: ERP measures the excess compensation investors demand for taking on equity market risk.",
+    "explanation": "Bond prices and market yields have an inverse relationship. When prevailing market rates rise, fixed-coupon existing bonds become less attractive, driving their price down until their effective market yield matches current market yields.\n\nExam Takeaway: Interest rates and bond prices move in opposite directions; rising rates lower existing bond prices and raise market yields.",
     "type": "apti"
   },
   {
-    "question": "Which financial ratio assesses how efficiently a firm uses its total asset base to generate revenue?",
+    "question": "In corporate strategy, what does the DuPont Analysis framework break Return on Equity (ROE) down into?",
     "options": [
-      "Current Ratio",
-      "Asset Turnover Ratio",
-      "Quick Ratio",
-      "Return on Equity"
+      "Gross Margin, Asset Turnover, and Debt-to-Equity Ratio",
+      "Net Profit Margin, Total Asset Turnover, and Financial Leverage (Equity Multiplier)",
+      "Operating Margin, Interest Coverage, and Current Ratio",
+      "EBITDA Margin, Capital Expenditure Ratio, and Working Capital Turnover"
     ],
     "answerIndex": 1,
-    "explanation": "Asset Turnover Ratio is calculated as Net Sales divided by Average Total Assets. It measures how effectively a company utilizes its assets to produce top-line revenue. Exam Takeaway: Asset turnover evaluates operational efficiency in generating revenue per dollar of assets.",
-    "type": "apti"
-  },
-  {
-    "question": "What is the primary objective of a commercial bank engaging in Interest Rate Swaps within its Treasury department?",
-    "options": [
-      "To completely eliminate credit default risk from corporate loans.",
-      "To hedge against interest rate risk arising from mismatches in asset-liability maturities.",
-      "To avoid compliance with regulatory Cash Reserve Ratio mandates.",
-      "To increase short-term equity share capital."
-    ],
-    "answerIndex": 1,
-    "explanation": "Interest Rate Swaps allow banks to convert fixed-rate cash flows into floating-rate flows (or vice versa), balancing asset and liability durations to mitigate interest rate volatility. Exam Takeaway: Interest Rate Swaps manage Asset-Liability Management (ALM) exposure by hedging rate fluctuations.",
-    "type": "apti"
-  },
-  {
-    "question": "What is the main purpose of the Debt Service Coverage Ratio (DSCR) in project finance and credit analysis?",
-    "options": [
-      "To measure equity shareholder returns following dividend payouts.",
-      "To determine whether a borrower generates operating income sufficient to cover annual principal and interest obligations.",
-      "To evaluate long-term market capitalization relative to total enterprise value.",
-      "To calculate the depreciation lifecycle of fixed assets."
-    ],
-    "answerIndex": 1,
-    "explanation": "DSCR equals Net Operating Income divided by Total Debt Service (Principal + Interest). A ratio above 1.0x indicates that the business produces sufficient cash flow to satisfy debt payment obligations. Exam Takeaway: DSCR evaluates a borrower's capacity to service annual debt debt obligations from operating earnings.",
-    "type": "apti"
-  },
-  {
-    "question": "Which section of a company's Cash Flow Statement records proceeds raised from issuing new corporate equity or paying dividends to shareholders?",
-    "options": [
-      "Cash Flow from Operations (CFO)",
-      "Cash Flow from Investing (CFI)",
-      "Cash Flow from Financing (CFF)",
-      "Supplemental Non-Cash Activities"
-    ],
-    "answerIndex": 2,
-    "explanation": "Cash Flow from Financing (CFF) tracks cash transactions involving debt issuers, equity investors, and dividend payments. Capital expenditures and asset sales belong to CFI. Exam Takeaway: CFF reflects interactions with debt and equity capital providers, including share issuances and dividends.",
-    "type": "apti"
-  },
-  {
-    "question": "In Excel financial modeling, what function returns the number of workdays between two dates, automatically excluding weekends and specified holidays?",
-    "options": [
-      "DATEDIF",
-      "NETWORKDAYS",
-      "WORKDAY",
-      "DAYS360"
-    ],
-    "answerIndex": 1,
-    "explanation": "NETWORKDAYS calculates the exact number of working days between a start date and end date while automatically excluding weekends and custom holiday lists provided by the analyst. Exam Takeaway: Use NETWORKDAYS to calculate business days between milestone dates in project finance models.",
+    "explanation": "The classic 3-step DuPont equation decomposes ROE into Profitability (Net Profit Margin = Net Income / Sales), Operating Efficiency (Asset Turnover = Sales / Total Assets), and Financial Leverage (Equity Multiplier = Total Assets / Shareholder Equity).\n\nExam Takeaway: DuPont analysis shows whether ROE is driven by operational profit margins, asset efficiency, or financial leverage.",
     "type": "apti"
   }
 ]
